@@ -27,4 +27,4 @@ addPatient("Priya", 25, "Cold");
 console.table(patients);
 console.log(findPatient(1));
 dischargePatient(1);
-console.table(patients);
+console.table(patients);console.log("Doctor: Dr. Kumar");
